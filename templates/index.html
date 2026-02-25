@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Shorts Architect Pro</title>
+    <style>
+        body { background: #0f172a; color: white; font-family: 'Segoe UI', sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+        .container { background: #1e293b; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); text-align: center; width: 90%; max-width: 500px; }
+        input { width: 100%; padding: 15px; margin: 20px 0; border-radius: 8px; border: none; background: #334155; color: white; font-size: 16px; }
+        button { background: #3b82f6; color: white; padding: 15px 30px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.3s; width: 100%; }
+        button:hover { background: #2563eb; }
+        .status { margin-top: 20px; color: #94a3b8; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AI Shorts Creator</h1>
+        <p>ইউটিউব লিঙ্ক দিন, আমরা ভাইরাল শর্টস বানিয়ে দেব</p>
+        <form action="/create_shorts" method="POST">
+            <input type="text" name="url" placeholder="Paste YouTube Link Here" required>
+            <button type="submit">ভিডিও তৈরি করুন</button>
+        </form>
+        <div class="status">প্রসেসিং হতে ১-৩ মিনিট সময় লাগতে পারে।</div>
+    </div>
+</body>
+</html>
